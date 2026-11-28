@@ -1,0 +1,6 @@
+{
+  "appId": "com.berryblast3d.game",
+  "appName": "Berry Blast 3D",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
